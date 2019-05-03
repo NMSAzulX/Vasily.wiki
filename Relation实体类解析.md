@@ -1,5 +1,3 @@
-<br/>  
-
 ### 关系实体类解析
 
 ***
@@ -30,7 +28,9 @@
 | :----: | :----------------------------------------: | :----------------------: |
 | 0 |	VasilyRunner + IVasilyNorml	| TEntityType |
 | 1 |	REntityType + SqlRelationMaker	| SqlRelationModel &lt;REntityType &gt; |
-| 2 |	SqlRelationModel &lt;REntityType &gt; + Template	| SqlRelation&lt;REntityType &gt; |
+| 2 |	SqlRelationModel &lt;REntityType &gt; + Template	| SqlRelation&lt;REntityType &gt; |  
+
+<br/>  
 
 
 ***
