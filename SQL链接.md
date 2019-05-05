@@ -1,6 +1,6 @@
 * ### 配置连接
 
-Vasily中封装的链接是基于读写分离操作的，使用key-value进行链接管理，并统一为IDbConnection提供实例。  
+Vasily中封装的链接是基于读写分离操作的，使用Key&Value进行链接管理，统一为IDbConnection提供实例。  
 
 配置代码如下：
 ```C#
