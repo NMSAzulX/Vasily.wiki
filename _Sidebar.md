@@ -8,6 +8,8 @@
 * 使用方法
     * [SQL连接](https://github.com/NMSAzulX/Vasily/wiki/SQL%E9%93%BE%E6%8E%A5)
     * [实体类注解](https://github.com/NMSAzulX/Vasily/wiki/)
+        * [普通实体类注解](https://github.com/NMSAzulX/Vasily/wiki/%E5%85%B3%E7%B3%BB%E5%AE%9E%E4%BD%93%E7%B1%BB%E8%A7%A3%E6%9E%90)
+        * [关系实体类注解](https://github.com/NMSAzulX/Vasily/wiki/%E5%85%B3%E7%B3%BB%E5%AE%9E%E4%BD%93%E7%B1%BB%E8%A7%A3%E6%9E%90)
 * [API Reference]()
 
 ## 版本详情
