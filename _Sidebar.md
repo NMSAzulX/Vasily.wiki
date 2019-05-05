@@ -5,6 +5,8 @@
     * [解析引擎](https://github.com/NMSAzulX/Vasily/wiki/%E6%9E%B6%E6%9E%84%E4%BB%8B%E7%BB%8D)
         * [正常实体类解析](https://github.com/NMSAzulX/Vasily/wiki/%E5%BC%95%E6%93%8E%E5%AF%B9%E6%99%AE%E9%80%9A%E5%AE%9E%E4%BD%93%E7%B1%BB%E7%9A%84%E8%A7%A3%E6%9E%90)
         * [关系实体类解析](https://github.com/NMSAzulX/Vasily/wiki/%E5%85%B3%E7%B3%BB%E5%AE%9E%E4%BD%93%E7%B1%BB%E8%A7%A3%E6%9E%90)
+* 使用方法
+    * [SQL连接]()
 * [API Reference]()
 
 ## 版本详情
