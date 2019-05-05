@@ -35,8 +35,6 @@ Vasily将链接字符串和类型封装成了委托,为了保证性能，委托�
  ![VasilyNormal](https://github.com/NMSAzulX/Vasily/blob/master/Image/CtorTest.png)  
 
 
-
-
 配置完成后，Vasily会将链接封装成委托(DbCreator)并写入内存，若要获取链接委托则需要使用如下方法：
 
 ```C#
