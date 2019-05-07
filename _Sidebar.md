@@ -24,5 +24,5 @@
 
 ## 更新详情
 
-* [2018]()
-* [2019]()
+* [2018](https://github.com/NMSAzulX/Vasily/wiki/Vasily2018)
+* [2019](https://github.com/NMSAzulX/Vasily/wiki/Vasily2019)
