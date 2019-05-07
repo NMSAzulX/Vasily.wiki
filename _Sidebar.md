@@ -18,7 +18,7 @@
 ## 联系方式
 
 * [FAQ]()
-* [Ask a question]()
+* [Ask a question](https://github.com/NMSAzulX/Vasily/issues/new)
 * [Submit an issue](https://github.com/NMSAzulX/Vasily/issues/new)
 * [Open a pull request](https://github.com/NMSAzulX/Vasily/compare)
 
