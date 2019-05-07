@@ -1,0 +1,2 @@
+- 2019-04-05：增加LINK操作，移除3个ignore注解。
+- 2019-04-07：增强VP协议，支持精确操作，增加VasilyProtocalController路由，提供灵活操作。
