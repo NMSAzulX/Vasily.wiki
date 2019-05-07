@@ -19,7 +19,7 @@
 
 * [FAQ]()
 * [Ask a question]()
-* [Submit an issue]()
+* [Submit an issue](https://github.com/NMSAzulX/Vasily/issues/new)
 * [Open a pull request]()
 
 ## 更新详情
