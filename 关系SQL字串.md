@@ -53,7 +53,7 @@
       * ##### 查询语句：
 
       ``` C#
-            GetFromSource        =      " SELECT * FROM `tb_student` AS `V_tb_student_TA` INNER JOIN `tb_student_class` AS `V_tb_student_class_TB` ON `V_tb_student_TA`.`student_id`=`V_tb_student_class_TB`.`student_id` AND `V_tb_student_class_TB`.`class_id`=@cid";
+            GetFromSource        =      "SELECT * FROM `tb_student` AS `V_tb_student_TA` INNER JOIN `tb_student_class` AS `V_tb_student_class_TB` ON `V_tb_student_TA`.`student_id`=`V_tb_student_class_TB`.`student_id` AND `V_tb_student_class_TB`.`class_id`=@cid";
             GetFromTable         =      "SELECT * FROM `tb_student` AS `V_tb_student_TA` INNER JOIN `tb_student_class` AS `V_tb_student_class_TB` ON `V_tb_student_TA`.`student_id`=`V_tb_student_class_TB`.`student_id` AND `V_tb_student_class_TB`.`class_id`=@class_id";          
       ```
       * ##### 更新语句：
