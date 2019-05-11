@@ -61,23 +61,23 @@
       * ##### 更新语句：
 
       ``` SQL
-            UpdateAllWhere       =      "UPDATE `tb_student` SET `Children`=@Children,`student_id`=@student_id,`name`=@name,`age`=@age,`last time`=@update_time,`create time`=@create_time WHERE"
+            UpdateAllWhere       =      "UPDATE `tb_student` SET `Children`=@Children,`student_id`=@student_id,`name`=@name,`age`=@age,`last time`=@update_time,`create time`=@create_time WHERE";
             UpdateAllByPrimary   =      "UPDATE `tb_student` SET `Children`=@Children,`student_id`=@student_id,`name`=@name,`age`=@age,`last time`=@update_time,`create time`=@create_time WHERE `oid`=@oid";        
       ```
       * ##### 插入语句：
 
       ``` SQL
-            InsertAll            =      "INSERT INTO `tb_student` (`Children`,`student_id`,`name`,`age`,`last time`,`create time`)VALUES(@Children,@student_id,@name,@age,@update_time,@create_time)"
+            InsertAll            =      "INSERT INTO `tb_student` (`Children`,`student_id`,`name`,`age`,`last time`,`create time`)VALUES(@Children,@student_id,@name,@age,@update_time,@create_time)";
       ```
       * ##### 删除语句：
 
       ``` SQL
-            DeleteWhere          =      "DELETE FROM `tb_student` WHERE"
-            DeleteByPrimary      =      "DELETE FROM `tb_student` WHERE `oid`=@oid"
+            DeleteWhere          =      "DELETE FROM `tb_student` WHERE";
+            DeleteByPrimary      =      "DELETE FROM `tb_student` WHERE `oid`=@oid";
       ```
 
    * #### 程序调用：
 
     ```C#
-        SqlEntites<Student>.InsertAll
+        SqlEntites<Student>.InsertAll;
     ```
