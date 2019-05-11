@@ -12,6 +12,8 @@
     * [实体类注解](https://github.com/NMSAzulX/Vasily/wiki/%E5%AE%9E%E4%BD%93%E7%B1%BB%E6%B3%A8%E8%A7%A3)
         * [单表实体类注解](https://github.com/NMSAzulX/Vasily/wiki/%E5%8D%95%E8%A1%A8%E5%AE%9E%E4%BD%93%E7%B1%BB%E6%B3%A8%E8%A7%A3)
         * [关系实体类注解](https://github.com/NMSAzulX/Vasily/wiki/%E5%85%B3%E7%B3%BB%E5%AE%9E%E4%BD%93%E7%B1%BB%E6%B3%A8%E8%A7%A3)
+    * [单表SQL字串](https://github.com/NMSAzulX/Vasily/wiki/%E5%AE%9E%E4%BD%93%E7%B1%BB%E6%B3%A8%E8%A7%A3)
+    * [关系SQL字串](https://github.com/NMSAzulX/Vasily/wiki/%E5%AE%9E%E4%BD%93%E7%B1%BB%E6%B3%A8%E8%A7%A3)
 * [API Reference]()
 
 ## 版本详情
